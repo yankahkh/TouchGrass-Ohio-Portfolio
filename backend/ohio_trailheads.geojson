@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.51,
+          41.08
+        ]
+      },
+      "properties": {
+        "OBJECTID": 100,
+        "LANDS_NAME": "DemoPark",
+        "PARK_NAME": "DemoPark",
+        "POI_NAME": "Example trailhead"
+      }
+    }
+  ]
+}
