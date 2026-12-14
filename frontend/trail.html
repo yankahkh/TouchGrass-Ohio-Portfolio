@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trail length, activities, trail segments, conditions, and trailhead information for Ohio trails.">
+  <title>Trail Details | TouchGrass Ohio</title>
+  <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/community.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="TouchGrass Ohio home"><span class="brand-icon" aria-hidden="true">✳</span> TouchGrass <span>Ohio</span></a>
+      <span class="header-tag">Explore more. Stay outside.</span>
+    </div>
+  </header>
+
+  <main class="detail-main container">
+    <a class="back-link" href="/">← Back to all trails</a>
+    <div id="loading" class="detail-panel detail-message" role="status">Loading trail details…</div>
+    <section id="detailPage" hidden>
+      <header class="detail-hero">
+        <p class="eyebrow dark">OHIO TRAIL DETAILS</p>
+        <h1 id="trailName">Trail</h1>
+        <p class="detail-park" id="parkName"></p>
+        <div class="detail-summary">
+          <span class="detail-length" id="trailLength"></span>
+          <div class="detail-badges" id="activities" aria-label="Trail activities"></div>
+        </div>
+      </header>
+
+      <div class="detail-content">
+        <section class="detail-panel" aria-labelledby="overviewHeading">
+          <h2 id="overviewHeading">Trail and park overview</h2>
+          <dl class="overview-grid" id="overview"></dl>
+        </section>
+
+        <section class="detail-panel" aria-labelledby="segmentsHeading">
+          <h2 id="segmentsHeading">Trail segments</h2>
+          <div id="segments" class="feature-list"></div>
+        </section>
+
+        <section class="detail-panel" aria-labelledby="trailheadsHeading">
+          <h2 id="trailheadsHeading">Trailheads recorded for this trail or park</h2>
+          <div id="trailheads" class="feature-list"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="errorState" class="detail-error" role="alert" hidden>
+      <h2>Trail details couldn't be loaded</h2>
+      <p id="errorText">Check that the Flask server and database are running, then try again.</p>
+      <a href="/">Return to the trail list</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><span>✳ TouchGrass Ohio</span><span>Trail information from Ohio Department of Natural Resources. Verify current access and permitted uses before visiting.</span></div></footer>
+
+  <p id="community-feedback" class="container" role="status" aria-live="polite"></p><script src="/assets/shared.js"></script><script src="/assets/trail.js"></script>
+</body>
+</html>

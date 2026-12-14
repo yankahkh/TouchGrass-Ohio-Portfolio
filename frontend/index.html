@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Ohio trails for hiking, biking, horseback riding, and more.">
+  <title>TouchGrass Ohio | Find Your Next Trail</title>
+  <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/community.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="TouchGrass Ohio home"><span class="brand-icon" aria-hidden="true">✳</span> TouchGrass <span>Ohio</span></a>
+      <a class="header-tag" href="/tools">Recommendations, comparison &amp; planner</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">OHIO TRAIL FINDER</p>
+        <h1>Your next adventure<br><em>starts here.</em></h1>
+        <p class="hero-description">Discover trails for hiking, cycling, horseback riding, and more across Ohio's parks and public lands.</p>
+        <a class="hero-link" href="#explore">Explore trails <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="container explore-section" id="featured" hidden>
+      <div class="section-heading"><h2>Featured trails</h2></div>
+      <div class="trail-grid" id="featuredGrid"></div>
+    </section>
+    <section class="explore-section container" id="explore">
+      <div class="section-heading">
+        <div><p class="eyebrow dark">FIND YOUR TRAIL</p><h2>Explore Ohio trails</h2><p class="section-subtitle">Find a route that fits your next outing.</p></div>
+        <p id="resultCount" class="result-count" role="status" aria-live="polite">Loading trails…</p>
+      </div>
+
+      <div class="filters-panel">
+        <div class="search-row">
+          <div class="field search-field"><label for="searchInput">Search trails or parks</label><input id="searchInput" type="search" placeholder="Search by trail or park name…" autocomplete="off"></div>
+          <div class="field sort-field"><label for="sortFilter">Sort by</label><select id="sortFilter"><option value="name-asc">Trail name: A–Z</option><option value="name-desc">Trail name: Z–A</option><option value="length-asc">Length: shortest first</option><option value="length-desc">Length: longest first</option></select></div>
+        </div>
+        <div class="filter-grid">
+          <div class="field"><label for="activityFilter">Activity</label><select id="activityFilter"><option value="">All Activities</option><option value="Hike">Hiking</option><option value="Mountain Bike">Mountain Biking</option><option value="On-Street Bike">Road Cycling</option><option value="Equestrian">Equestrian</option><option value="Horse">Horse Riding</option><option value="Shared Use">Shared Use</option><option value="ATV">ATV</option><option value="Snowmobile">Snowmobiling</option><option value="Park Trail">Park Trail</option><option value="Not Specified">Not Specified</option><option value="Unknown">Unknown</option></select></div>
+          <div class="field"><label for="parkFilter">Park</label><select id="parkFilter"><option value="">All Parks</option></select></div>
+          <div class="field"><label for="difficultyFilter">Difficulty</label><select id="difficultyFilter"><option value="">All Difficulties</option></select></div>
+          <div class="field"><label for="lengthFilter">Trail length</label><select id="lengthFilter"><option value="">Any Length</option><option value="0-2">Under 2 miles</option><option value="2-5">2–5 miles</option><option value="5-10">5–10 miles</option><option value="10+">Over 10 miles</option></select></div>
+        </div>
+        <div class="filter-actions"><button id="resetFilters" type="button">Clear filters</button><span class="filter-note">Sorting is kept when filters are cleared.</span></div>
+      </div>
+
+      <div id="trailGrid" class="trail-grid" aria-live="polite"><p class="message">Loading trails…</p></div>
+      <div id="noResults" class="empty-state" hidden><h3>No trails found</h3><p>Try a different search or clear your filters.</p><button id="clearEmpty" type="button">Clear filters</button></div>
+      <div id="errorMessage" class="error-state" role="alert" hidden><h3>Couldn't load trails</h3><p>Check that your Flask server is running and try refreshing the page.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>✳ TouchGrass Ohio</span><span>Trail information from Ohio Department of Natural Resources. Verify current access and permitted uses before visiting.</span></div></footer>
+
+  <p id="community-feedback" class="container" role="status" aria-live="polite"></p><script src="/assets/shared.js"></script><script src="/assets/index.js"></script>
+</body>
+</html>
